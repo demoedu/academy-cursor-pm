@@ -1,0 +1,24 @@
+{
+	"mcpServers": {
+		"perplexity-mcp": {
+			"env": {
+				"PERPLEXITY_API_KEY": "YOUR_API_KEY_HERE",
+				"PERPLEXITY_MODEL": "sonar"
+				},
+			"command": "uvx",
+			"args": [
+				"perplexity-mcp"
+			]
+	},
+	
+		  "tavily-remote-mcp": {
+			"command": "npx -y mcp-remote https://mcp.tavily.com/mcp/?tavilyApiKey=<your-api-key>",
+			"env": {}
+	}
+
+			
+		}
+}
+
+
+
